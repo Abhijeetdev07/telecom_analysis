@@ -63,23 +63,7 @@ Customer churn directly reduces recurring revenue and increases acquisition cost
 ├── python.ipynb                            # Cleaning, EDA, CSV export & MySQL ETL
 ├── telcom_churn_clean.csv                  # Cleaned dataset ready for SQL / Power BI
 ├── bus_Q.sql                               # MySQL queries answering business questions
-├── powerbi_dashboard_guide.md              # Power BI DAX, KPI & layout specification
 ├── .gitignore                              # Excludes .env and internal notes
 └── README.md                               # Project documentation
 ```
 
----
-
-## How to Run Locally
-
-1. Clone the repository and install Python dependencies (`pandas`, `numpy`, `matplotlib`, `seaborn`, `sqlalchemy`, `pymysql`).
-2. Create a `.env` file with your local MySQL settings:
-   ```env
-   MYSQL_USER=root
-   MYSQL_PASSWORD=your_password
-   MYSQL_HOST=localhost
-   MYSQL_PORT=3306
-   MYSQL_DATABASE=telco_churn
-   ```
-3. Create the database in MySQL (`CREATE DATABASE IF NOT EXISTS telco_churn;`) and run [python.ipynb](python.ipynb) to clean the data and load `telco_customers`.
-4. Run [bus_Q.sql](bus_Q.sql) in MySQL Workbench and connect Power BI Desktop to `telco_churn.telco_customers` (or [telcom_churn_clean.csv](telcom_churn_clean.csv)).
